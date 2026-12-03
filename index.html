@@ -324,6 +324,46 @@
   .thsw.on::after{content:"✓";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:var(--ck,#fff)}
   .thcustom{display:flex;align-items:center;gap:12px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:6px 0 8px;font-weight:700}
   .thcustom input{width:46px;height:46px;border:0;padding:0;background:none;cursor:pointer}
+  /* ===== Accessibilità ===== */
+  body.a11-l{zoom:1.15} body.a11-xl{zoom:1.3}
+  body.a11-b *:not(h1):not(h2):not(b):not(strong){font-weight:700!important}
+  body.a11-c{--muted:var(--text);--line:rgba(170,170,170,.95)}
+  body.a11-c :is(.tip,.hint,.step,.sub,.desc,small){color:var(--text)!important;opacity:1!important}
+  body.a11-c :is(.btn.ghost,.sheet,.piece,.item,.a11row,.rqbox,.explain){border:2px solid var(--line)!important}
+  body.a11-m *,body.a11-m *::before,body.a11-m *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  body.a11-bb .btn{padding:19px 22px!important;font-size:19px!important;min-height:60px}
+  body.a11-bb button{min-height:50px} body.a11-bb nav button{min-height:62px}
+  html.a11-ic{filter:invert(1);background:#fff}
+  html.a11-is{filter:invert(1) hue-rotate(180deg);background:#fff}
+  html.a11-is :is(img,video,.dot,.thsw){filter:invert(1) hue-rotate(180deg)}
+  .vf-focus{outline:3px solid #ffd60a!important;outline-offset:3px;border-radius:10px}
+  .readbtn{margin:0 0 14px}
+  .axdesc{color:var(--muted);font-size:14px;line-height:1.45;margin:8px 2px 0}
+  .axsteps{padding-left:22px;line-height:1.5;margin:14px 0}.axsteps li{margin:6px 0}
+  .a11row{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+  .a11h{display:flex;align-items:center;justify-content:space-between;gap:10px}.a11h b{font-size:16px}
+  .a11row p{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.4}
+  .a11tog{flex:none;min-width:88px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:9px 14px;font-weight:800;font-size:14.5px;cursor:pointer}
+  .a11tog[aria-pressed=true]{background:#2ecc71;color:#0b2215;border-color:#2ecc71}
+  .seg{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+  .seg button{flex:1;min-width:84px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 8px;font-weight:700;font-size:14.5px;cursor:pointer}
+  .seg button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .vfcard{border:2px solid var(--blue);background:rgba(61,139,255,.1)}
+  .vfsub{display:block;font-size:13.5px;color:var(--muted);font-weight:600;margin-top:2px}
+  .a11sel{display:block;width:100%;margin-top:6px;padding:11px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:15px}
+  /* ===== Protezione dei dati ===== */
+  .pdwarn{background:rgba(255,93,108,.12);border:2px solid var(--danger);border-radius:14px;padding:12px 14px;margin:0 0 12px;line-height:1.45;font-size:15px}
+  .pdwarn b{display:block;margin-bottom:6px;color:var(--danger);font-size:16px}
+  .pdl{display:block;font-weight:700;font-size:14.5px;margin:12px 0 0}
+  .pdin{display:block;width:100%;box-sizing:border-box;margin-top:6px;font-size:22px;letter-spacing:6px;text-align:center;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--text)}
+  .pdnote{color:var(--muted);font-size:13.5px;margin:10px 0}
+  .pdagree{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:15px;margin:12px 0}
+  .pdagree input{width:22px;height:22px;flex:none;margin-top:1px}
+  .pderr{color:var(--danger);font-weight:700;min-height:18px;margin:6px 0}
+  .pdstate{font-weight:800;margin:12px 0}.pdstate.on{color:#2ecc71}
+  .pdsep{height:1px;background:var(--line);margin:16px 0}
+  .rqbox{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0}
+  .rqbox p{margin:6px 0 0;line-height:1.45;font-size:14.5px;color:var(--muted)}.rqbox .btn{margin-top:10px}
   /* ===== Domande frequenti (pagina di benvenuto) ===== */
   .faq{margin-top:28px}
   .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
@@ -369,6 +409,7 @@
     <div class="feat"><div class="fi">🔁</div><div data-i18n="w_f14"><b>Varietà degli outfit</b><span>Scegli se ricevere sempre capi nuovi o se un capo può tornare per più giorni di fila.</span></div></div>
     <div class="feat"><div class="fi">☁️</div><div data-i18n="w_f15"><b>Account Google facoltativo</b><span>Se vuoi, accedi con Google: l'armadio si salva nel tuo Google Drive e lo ritrovi su ogni dispositivo, anche se cancelli i dati del browser.</span></div></div>
     <div class="feat"><div class="fi">🔒</div><div data-i18n="w_f5"><b>Privato e gratuito</b><span>Le foto restano sul tuo telefono, oppure nel tuo Google Drive se accedi: nessun abbonamento, nessuna pubblicità.</span></div></div>
+    <div class="feat"><div class="fi">🔐</div><div data-i18n="w_f18"><b>Protezione dei dati</b><span>Se vuoi, proteggi l'armadio salvato nel tuo Google Drive con la crittografia avanzata e un codice che conosci solo tu.</span></div></div>
     <div class="feat"><div class="fi">🌍</div><div data-i18n="w_f6"><b>In 4 lingue</b><span>Italiano, inglese, spagnolo e francese: cambia lingua dall'ingranaggio in alto a destra, dove trovi anche le altre impostazioni.</span></div></div>
   </div>
 
@@ -705,7 +746,8 @@ it:{
   axMore:"Puoi anche chiedere:",
   axQ1:"«Alexa, chiedi a outfit day cosa mi metto domani»",
   axQ2:"«Alexa, chiedi a outfit day se devo prendere l'ombrello»",
-  axQ3:"«Alexa, chiedi a outfit day: non so cosa mettermi»",
+  axQ3:"«Alexa, chiedi a outfit day se mi serve la sciarpa»",
+  axBtn:"🔊 Vai alla skill Alexa", axStore:"Apri la skill su Amazon", axNeedAcc:"Per usare la skill serve l'accesso con Google: Alexa legge il tuo armadio dal tuo Google Drive.", axStoreUrl:"https://www.amazon.it/dp/B0HTKK9FN2", axDesc:"Una skill è come un'app per Alexa: la attivi una volta e poi la usi solo con la voce, da un altoparlante Echo o dall'app Alexa sul telefono. Con la skill OutfitDay chiedi ad Alexa l'outfit di oggi o di domani, se ti serve l'ombrello o la sciarpa, che tempo fa e cosa portare in valigia, senza aprire il sito. Alexa ti propone lo stesso outfit che vedi qui.", axHow:"Come attivarla",
   nsTitle:"Novità nelle statistiche!",
   nsText:"Non devi più segnare ogni giorno cosa hai indossato: l'outfit del giorno viene contato da solo. Scegli in quale giorno della settimana vuoi controllare e correggere i capi indossati.",
   nsOk:"Conferma",
@@ -866,6 +908,46 @@ it:{
   themeCustom:"Scegli qualsiasi altro colore",
   themeDefault:"Torna allo sfondo originale",
   themeSaved:"Sfondo aggiornato!",
+  themeApply:"Applica", setData:"🔐 Protezione dei dati", pdTitle:"Protezione dei dati",
+  pdExplain:"Con la <b>crittografia avanzata</b>, l'armadio che OutfitDay salva nel tuo Google Drive viene chiuso con un codice che scegli tu. Se qualcuno riuscisse a entrare nel tuo account o a rubare il file, per esempio con un attacco hacker, vedrebbe solo dati illeggibili. Su questo dispositivo non devi fare niente: il codice ti viene chiesto solo quando accedi da un altro dispositivo.", pdAlexa:"Il piccolo file per la skill Alexa (senza foto) resta leggibile, altrimenti Alexa non potrebbe dirti l'outfit.", pdNeedAcc:"Per attivarla serve l'accesso con Google: la crittografia protegge l'armadio salvato nel tuo Google Drive.",
+  pdOn:"🔒 Crittografia avanzata attiva", pdOff:"Crittografia avanzata non attiva", pdEnable:"Attiva la crittografia avanzata",
+  pdChange:"Cambia codice", pdDisable:"Disattiva la crittografia", pdSetTitle:"Scegli il tuo codice",
+  pdWarn:"<b>⚠️ Importante: se dimentichi il codice non c'è nessun modo di recuperarlo.</b>Nemmeno OutfitDay può recuperarlo o reimpostarlo, perché il codice non viene salvato da nessuna parte. Senza codice, l'armadio salvato nel tuo Google Drive resterà illeggibile per sempre. Scrivilo in un posto sicuro.", pdCode:"Codice (solo numeri, almeno 6 cifre)", pdCode2:"Ripeti il codice",
+  pdOld:"Codice attuale", pdNew:"Nuovo codice (almeno 6 cifre)", pdTip:"Più cifre usi, più è difficile da indovinare: ti consigliamo almeno 8 cifre, senza date di nascita o sequenze come 123456.",
+  pdAgree:"Ho capito: se dimentico il codice, nessuno potrà recuperarlo.", pdActivate:"Attiva", pdErrShort:"Il codice deve avere almeno 6 cifre, solo numeri.",
+  pdErrSame:"I due codici non sono uguali.", pdErrEasy:"Questo codice è troppo facile da indovinare: scegline un altro.", pdErrAgree:"Conferma di aver capito che il codice non si può recuperare.",
+  pdWorking:"Sto proteggendo i tuoi dati…", pdDone:"Fatto! I tuoi dati sono protetti 🔒", pdChanged:"Codice cambiato!",
+  pdOffTitle:"Disattivare la crittografia?", pdOffText:"Inserisci il codice per confermare. L'armadio nel tuo Google Drive tornerà a essere salvato senza codice.", pdOffDone:"Crittografia disattivata.",
+  pdWrong:"Codice sbagliato.", pdWait:"Troppi tentativi. Riprova tra {n} secondi.", pdChecking:"Controllo…",
+  pdUnlockTitle:"Inserisci il tuo codice", pdUnlockText:"Il tuo armadio è protetto dalla crittografia avanzata. Inserisci il codice che hai scelto per aprirlo su questo dispositivo.", pdUnlock:"Sblocca",
+  pdForgot:"Non ricordo il codice", pdForgotTitle:"Hai dimenticato il codice?", pdForgotText:"Il codice non si può recuperare, nemmeno da OutfitDay. Puoi solo ricominciare: l'armadio protetto nel tuo Google Drive verrà cancellato e sostituito con quello che c'è su questo dispositivo. I capi salvati solo nel Drive andranno persi.",
+  pdForgotOk:"Cancella e ricomincia", pdLocked:"Il tuo armadio nel Drive è protetto: per sincronizzarlo tocca Sincronizza ora e inserisci il codice.", w_f18:"<b>Protezione dei dati</b><span>Se vuoi, proteggi l'armadio salvato nel tuo Google Drive con la crittografia avanzata e un codice che conosci solo tu.</span>",
+  rqBtn:"📥 Richiedi i tuoi dati", rqTitle:"Richiedi i tuoi dati", rqIntro:"OutfitDay non ha un server: chi l'ha creato non conserva i tuoi capi, le tue foto né le tue impostazioni. Per questo la richiesta è immediata: qui sotto trovi esattamente dove si trovano tutti i tuoi dati e come averne una copia.",
+  rqDev:"📱 Su questo dispositivo", rqDevT:"Capi con le foto, impostazioni, stile, outfit dei giorni passati e progressi di Outfit Pro sono salvati nella memoria del browser di questo dispositivo. Puoi scaricarli tutti in un unico file.", rqDevB:"Scarica tutti i miei dati",
+  rqDevDone:"File scaricato: lo trovi nella cartella Download.", rqDrive:"☁️ Nel tuo Google Drive", rqDriveT:"Se accedi con Google, OutfitDay salva due file in una cartella nascosta del tuo Drive riservata al sito: <b>outfitday.json</b> (tutto l'armadio, crittografato se hai attivato la protezione) e <b>outfitday-alexa.json</b> (il file leggero senza foto per la skill Alexa). I file nascosti non si aprono da Drive, ma puoi scaricarli da qui. Per cancellarli: Google Drive → Impostazioni → Gestisci app → OutfitDay → Opzioni → Elimina dati app nascosti.",
+  rqDriveB:"Scarica i file del Drive", rqDriveNo:"Non hai fatto l'accesso con Google, quindi nel tuo Drive non c'è nulla di OutfitDay.", rqDriveNone:"Nel tuo Drive non ci sono ancora file di OutfitDay.",
+  rqDriveErr:"Download dal Drive non riuscito. Riprova tra poco.", rqAlexa:"🗣️ Alexa", rqAlexaT:"La skill OutfitDay legge solo il file leggero nel tuo Drive. Le registrazioni della tua voce le conserva Amazon: puoi vederle e cancellarle nell'app Alexa, nelle impostazioni Privacy di Alexa.",
+  rqServ:"🌍 Servizi usati dal sito", rqServT:"Per il meteo il sito manda la tua posizione o la tua città a Open-Meteo. Per trovare il nome della città e i negozi vicini usa OpenStreetMap. Se il GPS non funziona, stima la città dalla connessione internet (ipapi, ipwho.is, GeoJS). Ricevono solo quello che serve in quel momento e OutfitDay non conserva nulla: per i dati tenuti da questi servizi bisogna rivolgersi a loro.", rqMe:"👤 Chi ha creato OutfitDay",
+  rqMeT:"Riceve solo le risposte al questionario facoltativo, che sono anonime: niente nome, niente email. Per questo non è possibile risalire alle tue risposte né restituirle. Non riceve nessun altro dato.", rqPriv:"Leggi l'informativa sulla privacy",
+  setA11y:"♿ Accessibilità", a11Title:"Accessibilità", a11Explain:"Rendi OutfitDay più comodo da vedere, toccare e ascoltare. Le scelte valgono solo su questo dispositivo. Se sul telefono hai già attivato «Riduci movimento» o «Aumenta contrasto», OutfitDay li segue da solo. OutfitDay funziona anche con VoiceOver e TalkBack.",
+  vfName:"Voice Fashion", vfSub:"Il sito ti legge tutto ad alta voce", vfDesc:"Tocca una volta qualsiasi cosa per sentire cos'è, toccala di nuovo per usarla. Quando apri una sezione o una finestra, te la legge. Se usi già VoiceOver o TalkBack non attivarla, altrimenti sentiresti due voci insieme.",
+  vfRate:"Velocità della voce", rateSlow:"Lenta", rateNorm:"Normale",
+  rateFast:"Veloce", vfVoice:"Voce", vfVoiceSys:"Voce del telefono",
+  vfTry:"▶ Prova la voce", vfSample:"Ciao! Sono la voce di OutfitDay.", a11Size:"🔠 Dimensione del testo",
+  a11SizeD:"Ingrandisce testi e pulsanti di tutto il sito.", sizeN:"Normale", sizeL:"Grande",
+  sizeXL:"Molto grande", a11Bold:"✍️ Testo in grassetto", a11BoldD:"Tutte le scritte più spesse e facili da leggere.",
+  a11Contrast:"🌓 Contrasto alto", a11ContrastD:"Testi e bordi più marcati, niente scritte grigio chiaro.", a11Invert:"🔄 Inversione dei colori",
+  a11InvertD:"Classica inverte tutto il sito. Smart inverte il sito ma lascia le foto dei vestiti con i colori veri.", invNone:"No", invClassic:"Classica",
+  invSmart:"Smart", a11Motion:"🎞️ Riduci il movimento", a11MotionD:"Toglie animazioni ed effetti di movimento.",
+  a11Read:"🔊 Leggi il mio outfit", a11ReadD:"Aggiunge nell'Outfit del giorno un pulsante che ti dice a voce cosa indossare e che tempo fa.", a11Color:"🎨 Colore detto a voce",
+  a11ColorD:"Quando carichi un capo, il sito ti dice a voce il colore che ha riconosciuto, così puoi confermarlo o correggerlo.", a11Big:"👆 Pulsanti più grandi", a11BigD:"Pulsanti più alti e più facili da toccare.",
+  a11On:"Attivo", a11Off:"Spento", a11Reset:"Ripristina",
+  a11ResetDone:"Accessibilità ripristinata.", a11Home:"Applica", readBtn:"🔊 Leggi il mio outfit",
+  readIntro:"Ecco il tuo outfit di oggi: {list}.", readColor:"Colore riconosciuto: {c}.", vfBtn:"pulsante",
+  vfLink:"link", vfField:"campo di testo", vfCheck:"casella",
+  vfChecked:"selezionata", vfUnchecked:"non selezionata", vfImg:"foto",
+  vfClose:"Chiudi la finestra. Tocca di nuovo per chiuderla.", vfOnMsg:"Voice Fashion attiva. Tocca una volta per ascoltare, tocca di nuovo per usare.", vfOffMsg:"Voice Fashion disattivata.",
+  vfNoVoice:"Questo browser non sa leggere ad alta voce.",
   pa14:"🎨 <b>Colore e sfondo</b> · personalizza il sito con tante sfumature morbide o con il colore a tinta unita che preferisci",
   langSearch:"Cerca una lingua…",
   langNone:"Nessuna lingua trovata.",
@@ -1146,7 +1228,8 @@ en:{
   axMore:"You can also ask:",
   axQ1:"“Alexa, ask outfit day what should I wear tomorrow”",
   axQ2:"“Alexa, ask outfit day do I need an umbrella”",
-  axQ3:"“Alexa, ask outfit day: I don't know what to wear”",
+  axQ3:"“Alexa, ask outfit day do I need a scarf”",
+  axBtn:"🔊 Go to the Alexa skill", axStore:"Open the skill on Amazon", axNeedAcc:"To use the skill you need to sign in with Google: Alexa reads your wardrobe from your Google Drive.", axStoreUrl:"https://www.amazon.com/dp/B0HTKK9FN2", axDesc:"A skill is like an app for Alexa: you turn it on once and then use it just with your voice, on an Echo speaker or in the Alexa app on your phone. With the OutfitDay skill you can ask Alexa for today's or tomorrow's outfit, whether you need an umbrella or a scarf, what the weather is like and what to pack, without opening the site. Alexa suggests the same outfit you see here.", axHow:"How to turn it on",
   nsTitle:"New in statistics!",
   nsText:"You no longer need to mark what you wore every day: today's outfit is counted automatically. Choose which day of the week you want to check and correct the items you wore.",
   nsOk:"Confirm",
@@ -1307,6 +1390,46 @@ en:{
   themeCustom:"Pick any other colour",
   themeDefault:"Back to the original background",
   themeSaved:"Background updated!",
+  themeApply:"Apply", setData:"🔐 Data protection", pdTitle:"Data protection",
+  pdExplain:"With <b>advanced encryption</b>, the wardrobe OutfitDay saves in your Google Drive is locked with a code you choose. If someone managed to get into your account or steal the file, for example in a hacker attack, they would only see unreadable data. On this device you don't need to do anything: you're asked for the code only when you sign in from another device.", pdAlexa:"The small file for the Alexa skill (no photos) stays readable, otherwise Alexa couldn't tell you your outfit.", pdNeedAcc:"To turn it on you need to sign in with Google: encryption protects the wardrobe saved in your Google Drive.",
+  pdOn:"🔒 Advanced encryption is on", pdOff:"Advanced encryption is off", pdEnable:"Turn on advanced encryption",
+  pdChange:"Change code", pdDisable:"Turn off encryption", pdSetTitle:"Choose your code",
+  pdWarn:"<b>⚠️ Important: if you forget the code, there is no way to recover it.</b>Not even OutfitDay can recover or reset it, because the code is never saved anywhere. Without the code, the wardrobe saved in your Google Drive will stay unreadable forever. Write it down somewhere safe.", pdCode:"Code (numbers only, at least 6 digits)", pdCode2:"Repeat the code",
+  pdOld:"Current code", pdNew:"New code (at least 6 digits)", pdTip:"The more digits you use, the harder it is to guess: we recommend at least 8 digits, with no birth dates or sequences like 123456.",
+  pdAgree:"I understand: if I forget the code, nobody can recover it.", pdActivate:"Turn on", pdErrShort:"The code must have at least 6 digits, numbers only.",
+  pdErrSame:"The two codes don't match.", pdErrEasy:"This code is too easy to guess: choose another one.", pdErrAgree:"Confirm that you understand the code can't be recovered.",
+  pdWorking:"Protecting your data…", pdDone:"Done! Your data is protected 🔒", pdChanged:"Code changed!",
+  pdOffTitle:"Turn off encryption?", pdOffText:"Enter your code to confirm. The wardrobe in your Google Drive will be saved without a code again.", pdOffDone:"Encryption turned off.",
+  pdWrong:"Wrong code.", pdWait:"Too many attempts. Try again in {n} seconds.", pdChecking:"Checking…",
+  pdUnlockTitle:"Enter your code", pdUnlockText:"Your wardrobe is protected by advanced encryption. Enter the code you chose to open it on this device.", pdUnlock:"Unlock",
+  pdForgot:"I don't remember the code", pdForgotTitle:"Forgot your code?", pdForgotText:"The code can't be recovered, not even by OutfitDay. You can only start over: the protected wardrobe in your Google Drive will be deleted and replaced with the one on this device. Items saved only in Drive will be lost.",
+  pdForgotOk:"Delete and start over", pdLocked:"Your wardrobe in Drive is protected: to sync it, tap Sync now and enter your code.", w_f18:"<b>Data protection</b><span>If you like, protect the wardrobe saved in your Google Drive with advanced encryption and a code only you know.</span>",
+  rqBtn:"📥 Request your data", rqTitle:"Request your data", rqIntro:"OutfitDay has no server: its creator doesn't keep your items, your photos or your settings. That's why the request is instant: below you'll find exactly where all your data is and how to get a copy.",
+  rqDev:"📱 On this device", rqDevT:"Items with photos, settings, style, past outfits and Outfit Pro progress are saved in this device's browser storage. You can download all of it in a single file.", rqDevB:"Download all my data",
+  rqDevDone:"File downloaded: you'll find it in your Downloads folder.", rqDrive:"☁️ In your Google Drive", rqDriveT:"If you sign in with Google, OutfitDay saves two files in a hidden folder of your Drive reserved for the site: <b>outfitday.json</b> (your whole wardrobe, encrypted if you turned on protection) and <b>outfitday-alexa.json</b> (the light file without photos for the Alexa skill). Hidden files can't be opened from Drive, but you can download them here. To delete them: Google Drive → Settings → Manage apps → OutfitDay → Options → Delete hidden app data.",
+  rqDriveB:"Download the Drive files", rqDriveNo:"You haven't signed in with Google, so there's nothing from OutfitDay in your Drive.", rqDriveNone:"There are no OutfitDay files in your Drive yet.",
+  rqDriveErr:"Download from Drive failed. Try again shortly.", rqAlexa:"🗣️ Alexa", rqAlexaT:"The OutfitDay skill only reads the light file in your Drive. Recordings of your voice are kept by Amazon: you can see and delete them in the Alexa app, in the Alexa Privacy settings.",
+  rqServ:"🌍 Services used by the site", rqServT:"For the weather, the site sends your location or your city to Open-Meteo. To find your city's name and nearby shops it uses OpenStreetMap. If GPS doesn't work, it estimates your city from your internet connection (ipapi, ipwho.is, GeoJS). They only receive what's needed at that moment and OutfitDay keeps nothing: for data held by these services, you need to contact them.", rqMe:"👤 OutfitDay's creator",
+  rqMeT:"Only receives answers to the optional questionnaire, which are anonymous: no name, no email. That's why your answers can't be traced back to you or returned. No other data is received.", rqPriv:"Read the privacy policy",
+  setA11y:"♿ Accessibility", a11Title:"Accessibility", a11Explain:"Make OutfitDay easier to see, tap and listen to. These choices only apply on this device. If you've already turned on “Reduce Motion” or “Increase Contrast” on your phone, OutfitDay follows them automatically. OutfitDay also works with VoiceOver and TalkBack.",
+  vfName:"Voice Fashion", vfSub:"The site reads everything aloud to you", vfDesc:"Tap anything once to hear what it is, tap it again to use it. When you open a section or a window, it reads it to you. If you already use VoiceOver or TalkBack, don't turn it on, or you'll hear two voices at once.",
+  vfRate:"Voice speed", rateSlow:"Slow", rateNorm:"Normal",
+  rateFast:"Fast", vfVoice:"Voice", vfVoiceSys:"Phone voice",
+  vfTry:"▶ Try the voice", vfSample:"Hi! I'm the voice of OutfitDay.", a11Size:"🔠 Text size",
+  a11SizeD:"Makes text and buttons bigger across the whole site.", sizeN:"Normal", sizeL:"Large",
+  sizeXL:"Extra large", a11Bold:"✍️ Bold text", a11BoldD:"All text thicker and easier to read.",
+  a11Contrast:"🌓 High contrast", a11ContrastD:"Stronger text and borders, no light-grey text.", a11Invert:"🔄 Invert colours",
+  a11InvertD:"Classic inverts the whole site. Smart inverts the site but keeps the photos of your clothes in their real colours.", invNone:"No", invClassic:"Classic",
+  invSmart:"Smart", a11Motion:"🎞️ Reduce motion", a11MotionD:"Removes animations and motion effects.",
+  a11Read:"🔊 Read my outfit", a11ReadD:"Adds a button to Outfit of the day that tells you aloud what to wear and what the weather is like.", a11Color:"🎨 Colour read aloud",
+  a11ColorD:"When you add an item, the site tells you aloud the colour it recognised, so you can confirm or correct it.", a11Big:"👆 Bigger buttons", a11BigD:"Taller buttons that are easier to tap.",
+  a11On:"On", a11Off:"Off", a11Reset:"Reset",
+  a11ResetDone:"Accessibility reset.", a11Home:"Apply", readBtn:"🔊 Read my outfit",
+  readIntro:"Here's your outfit for today: {list}.", readColor:"Colour recognised: {c}.", vfBtn:"button",
+  vfLink:"link", vfField:"text field", vfCheck:"checkbox",
+  vfChecked:"checked", vfUnchecked:"not checked", vfImg:"photo",
+  vfClose:"Close the window. Tap again to close it.", vfOnMsg:"Voice Fashion on. Tap once to listen, tap again to use.", vfOffMsg:"Voice Fashion off.",
+  vfNoVoice:"This browser can't read aloud.",
   pa14:"🎨 <b>Colour and background</b> · personalise the site with soft gradients or the solid colour you like best",
   langSearch:"Search for a language…",
   langNone:"No language found.",
@@ -1587,7 +1710,8 @@ es:{
   axMore:"También puedes preguntar:",
   axQ1:"«Alexa, pregunta a outfit day qué me pongo mañana»",
   axQ2:"«Alexa, pregunta a outfit day si tengo que llevar paraguas»",
-  axQ3:"«Alexa, pregunta a outfit day: no sé qué ponerme»",
+  axQ3:"«Alexa, pregunta a outfit day si necesito bufanda»",
+  axBtn:"🔊 Ir a la skill de Alexa", axStore:"Abrir la skill en Amazon", axNeedAcc:"Para usar la skill tienes que acceder con Google: Alexa lee tu armario desde tu Google Drive.", axStoreUrl:"https://www.amazon.es/dp/B0HTKK9FN2", axDesc:"Una skill es como una app para Alexa: la activas una vez y luego la usas solo con la voz, desde un altavoz Echo o desde la app Alexa del teléfono. Con la skill OutfitDay le pides a Alexa el outfit de hoy o de mañana, si necesitas paraguas o bufanda, qué tiempo hace y qué llevar en la maleta, sin abrir la web. Alexa te propone el mismo outfit que ves aquí.", axHow:"Cómo activarla",
   nsTitle:"¡Novedades en las estadísticas!",
   nsText:"Ya no tienes que marcar cada día lo que te has puesto: el outfit del día se cuenta solo. Elige qué día de la semana quieres revisar y corregir las prendas que te pusiste.",
   nsOk:"Confirmar",
@@ -1748,6 +1872,46 @@ es:{
   themeCustom:"Elige cualquier otro color",
   themeDefault:"Volver al fondo original",
   themeSaved:"¡Fondo actualizado!",
+  themeApply:"Aplicar", setData:"🔐 Protección de datos", pdTitle:"Protección de datos",
+  pdExplain:"Con el <b>cifrado avanzado</b>, el armario que OutfitDay guarda en tu Google Drive se cierra con un código que eliges tú. Si alguien lograra entrar en tu cuenta o robar el archivo, por ejemplo con un ataque informático, solo vería datos ilegibles. En este dispositivo no tienes que hacer nada: el código solo se te pide cuando accedes desde otro dispositivo.", pdAlexa:"El pequeño archivo para la skill de Alexa (sin fotos) sigue siendo legible; si no, Alexa no podría decirte tu outfit.", pdNeedAcc:"Para activarlo tienes que acceder con Google: el cifrado protege el armario guardado en tu Google Drive.",
+  pdOn:"🔒 Cifrado avanzado activado", pdOff:"Cifrado avanzado desactivado", pdEnable:"Activar el cifrado avanzado",
+  pdChange:"Cambiar código", pdDisable:"Desactivar el cifrado", pdSetTitle:"Elige tu código",
+  pdWarn:"<b>⚠️ Importante: si olvidas el código, no hay ninguna forma de recuperarlo.</b>Ni siquiera OutfitDay puede recuperarlo o restablecerlo, porque el código no se guarda en ningún sitio. Sin el código, el armario guardado en tu Google Drive quedará ilegible para siempre. Anótalo en un lugar seguro.", pdCode:"Código (solo números, al menos 6 cifras)", pdCode2:"Repite el código",
+  pdOld:"Código actual", pdNew:"Código nuevo (al menos 6 cifras)", pdTip:"Cuantas más cifras uses, más difícil es de adivinar: te recomendamos al menos 8 cifras, sin fechas de nacimiento ni secuencias como 123456.",
+  pdAgree:"Lo entiendo: si olvido el código, nadie podrá recuperarlo.", pdActivate:"Activar", pdErrShort:"El código debe tener al menos 6 cifras, solo números.",
+  pdErrSame:"Los dos códigos no coinciden.", pdErrEasy:"Este código es demasiado fácil de adivinar: elige otro.", pdErrAgree:"Confirma que entiendes que el código no se puede recuperar.",
+  pdWorking:"Protegiendo tus datos…", pdDone:"¡Hecho! Tus datos están protegidos 🔒", pdChanged:"¡Código cambiado!",
+  pdOffTitle:"¿Desactivar el cifrado?", pdOffText:"Introduce el código para confirmar. El armario de tu Google Drive volverá a guardarse sin código.", pdOffDone:"Cifrado desactivado.",
+  pdWrong:"Código incorrecto.", pdWait:"Demasiados intentos. Inténtalo de nuevo en {n} segundos.", pdChecking:"Comprobando…",
+  pdUnlockTitle:"Introduce tu código", pdUnlockText:"Tu armario está protegido con cifrado avanzado. Introduce el código que elegiste para abrirlo en este dispositivo.", pdUnlock:"Desbloquear",
+  pdForgot:"No recuerdo el código", pdForgotTitle:"¿Has olvidado el código?", pdForgotText:"El código no se puede recuperar, ni siquiera OutfitDay puede hacerlo. Solo puedes empezar de nuevo: el armario protegido de tu Google Drive se borrará y se sustituirá por el de este dispositivo. Las prendas guardadas solo en Drive se perderán.",
+  pdForgotOk:"Borrar y empezar de nuevo", pdLocked:"Tu armario en Drive está protegido: para sincronizarlo toca Sincronizar ahora e introduce el código.", w_f18:"<b>Protección de datos</b><span>Si quieres, protege el armario guardado en tu Google Drive con cifrado avanzado y un código que solo conoces tú.</span>",
+  rqBtn:"📥 Solicita tus datos", rqTitle:"Solicita tus datos", rqIntro:"OutfitDay no tiene servidor: quien lo creó no guarda tus prendas, tus fotos ni tus ajustes. Por eso la solicitud es inmediata: aquí abajo encuentras exactamente dónde están todos tus datos y cómo obtener una copia.",
+  rqDev:"📱 En este dispositivo", rqDevT:"Las prendas con sus fotos, los ajustes, el estilo, los outfits de días pasados y el progreso de Outfit Pro se guardan en la memoria del navegador de este dispositivo. Puedes descargarlo todo en un solo archivo.", rqDevB:"Descargar todos mis datos",
+  rqDevDone:"Archivo descargado: lo encontrarás en la carpeta Descargas.", rqDrive:"☁️ En tu Google Drive", rqDriveT:"Si accedes con Google, OutfitDay guarda dos archivos en una carpeta oculta de tu Drive reservada para la web: <b>outfitday.json</b> (todo el armario, cifrado si activaste la protección) y <b>outfitday-alexa.json</b> (el archivo ligero sin fotos para la skill de Alexa). Los archivos ocultos no se abren desde Drive, pero puedes descargarlos aquí. Para borrarlos: Google Drive → Configuración → Gestionar aplicaciones → OutfitDay → Opciones → Eliminar datos ocultos de la aplicación.",
+  rqDriveB:"Descargar los archivos de Drive", rqDriveNo:"No has accedido con Google, así que en tu Drive no hay nada de OutfitDay.", rqDriveNone:"Todavía no hay archivos de OutfitDay en tu Drive.",
+  rqDriveErr:"No se pudo descargar desde Drive. Inténtalo de nuevo en un momento.", rqAlexa:"🗣️ Alexa", rqAlexaT:"La skill OutfitDay solo lee el archivo ligero de tu Drive. Las grabaciones de tu voz las guarda Amazon: puedes verlas y borrarlas en la app Alexa, en los ajustes de Privacidad de Alexa.",
+  rqServ:"🌍 Servicios que usa la web", rqServT:"Para el tiempo, la web envía tu ubicación o tu ciudad a Open-Meteo. Para encontrar el nombre de la ciudad y las tiendas cercanas usa OpenStreetMap. Si el GPS no funciona, calcula la ciudad a partir de tu conexión a internet (ipapi, ipwho.is, GeoJS). Solo reciben lo necesario en ese momento y OutfitDay no guarda nada: para los datos que tengan estos servicios hay que dirigirse a ellos.", rqMe:"👤 Quien creó OutfitDay",
+  rqMeT:"Solo recibe las respuestas al cuestionario opcional, que son anónimas: sin nombre ni email. Por eso no es posible saber cuáles son tus respuestas ni devolvértelas. No recibe ningún otro dato.", rqPriv:"Lee la política de privacidad",
+  setA11y:"♿ Accesibilidad", a11Title:"Accesibilidad", a11Explain:"Haz que OutfitDay sea más cómodo de ver, tocar y escuchar. Las opciones solo valen en este dispositivo. Si en el teléfono ya activaste «Reducir movimiento» o «Aumentar contraste», OutfitDay los sigue solo. OutfitDay también funciona con VoiceOver y TalkBack.",
+  vfName:"Voice Fashion", vfSub:"La web te lo lee todo en voz alta", vfDesc:"Toca una vez cualquier cosa para oír qué es, tócala otra vez para usarla. Cuando abres una sección o una ventana, te la lee. Si ya usas VoiceOver o TalkBack no la actives, o oirías dos voces a la vez.",
+  vfRate:"Velocidad de la voz", rateSlow:"Lenta", rateNorm:"Normal",
+  rateFast:"Rápida", vfVoice:"Voz", vfVoiceSys:"Voz del teléfono",
+  vfTry:"▶ Probar la voz", vfSample:"¡Hola! Soy la voz de OutfitDay.", a11Size:"🔠 Tamaño del texto",
+  a11SizeD:"Agranda textos y botones de toda la web.", sizeN:"Normal", sizeL:"Grande",
+  sizeXL:"Muy grande", a11Bold:"✍️ Texto en negrita", a11BoldD:"Todos los textos más gruesos y fáciles de leer.",
+  a11Contrast:"🌓 Contraste alto", a11ContrastD:"Textos y bordes más marcados, sin textos gris claro.", a11Invert:"🔄 Invertir colores",
+  a11InvertD:"Clásica invierte toda la web. Inteligente invierte la web pero deja las fotos de tu ropa con sus colores reales.", invNone:"No", invClassic:"Clásica",
+  invSmart:"Inteligente", a11Motion:"🎞️ Reducir movimiento", a11MotionD:"Quita animaciones y efectos de movimiento.",
+  a11Read:"🔊 Lee mi outfit", a11ReadD:"Añade en el Outfit del día un botón que te dice en voz alta qué ponerte y qué tiempo hace.", a11Color:"🎨 Color en voz alta",
+  a11ColorD:"Cuando subes una prenda, la web te dice en voz alta el color que ha reconocido, para que puedas confirmarlo o corregirlo.", a11Big:"👆 Botones más grandes", a11BigD:"Botones más altos y fáciles de tocar.",
+  a11On:"Activado", a11Off:"Desactivado", a11Reset:"Restablecer",
+  a11ResetDone:"Accesibilidad restablecida.", a11Home:"Aplicar", readBtn:"🔊 Lee mi outfit",
+  readIntro:"Este es tu outfit de hoy: {list}.", readColor:"Color reconocido: {c}.", vfBtn:"botón",
+  vfLink:"enlace", vfField:"campo de texto", vfCheck:"casilla",
+  vfChecked:"marcada", vfUnchecked:"sin marcar", vfImg:"foto",
+  vfClose:"Cerrar la ventana. Toca otra vez para cerrarla.", vfOnMsg:"Voice Fashion activada. Toca una vez para escuchar, otra vez para usar.", vfOffMsg:"Voice Fashion desactivada.",
+  vfNoVoice:"Este navegador no puede leer en voz alta.",
   pa14:"🎨 <b>Color y fondo</b> · personaliza la web con degradados suaves o con el color liso que prefieras",
   langSearch:"Busca un idioma…",
   langNone:"No se ha encontrado ningún idioma.",
@@ -2028,7 +2192,8 @@ fr:{
   axMore:"Tu peux aussi demander :",
   axQ1:"« Alexa, demande à outfit day qu'est-ce que je mets demain »",
   axQ2:"« Alexa, demande à outfit day s'il faut un parapluie »",
-  axQ3:"« Alexa, demande à outfit day : je ne sais pas quoi mettre »",
+  axQ3:"« Alexa, demande à outfit day si j'ai besoin d'une écharpe »",
+  axBtn:"🔊 Aller à la skill Alexa", axStore:"Ouvrir la skill sur Amazon", axNeedAcc:"Pour utiliser la skill, il faut te connecter avec Google : Alexa lit ton dressing depuis ton Google Drive.", axStoreUrl:"https://www.amazon.fr/dp/B0HTKK9FN2", axDesc:"Une skill, c'est comme une appli pour Alexa : tu l'actives une fois puis tu l'utilises seulement avec ta voix, sur une enceinte Echo ou dans l'appli Alexa de ton téléphone. Avec la skill OutfitDay, tu demandes à Alexa ta tenue du jour ou de demain, si tu as besoin d'un parapluie ou d'une écharpe, quel temps il fait et quoi mettre dans ta valise, sans ouvrir le site. Alexa te propose la même tenue que tu vois ici.", axHow:"Comment l'activer",
   nsTitle:"Du nouveau dans les statistiques !",
   nsText:"Tu n'as plus besoin de noter chaque jour ce que tu as porté : la tenue du jour est comptée automatiquement. Choisis quel jour de la semaine tu veux vérifier et corriger les vêtements portés.",
   nsOk:"Confirmer",
@@ -2189,6 +2354,46 @@ fr:{
   themeCustom:"Choisis n'importe quelle autre couleur",
   themeDefault:"Revenir au fond d'origine",
   themeSaved:"Fond mis à jour !",
+  themeApply:"Appliquer", setData:"🔐 Protection des données", pdTitle:"Protection des données",
+  pdExplain:"Avec le <b>chiffrement avancé</b>, le dressing qu'OutfitDay enregistre dans ton Google Drive est verrouillé par un code que tu choisis. Si quelqu'un réussissait à entrer dans ton compte ou à voler le fichier, par exemple lors d'une attaque informatique, il ne verrait que des données illisibles. Sur cet appareil tu n'as rien à faire : le code t'est demandé seulement quand tu te connectes depuis un autre appareil.", pdAlexa:"Le petit fichier pour la skill Alexa (sans photos) reste lisible, sinon Alexa ne pourrait pas te dire ta tenue.", pdNeedAcc:"Pour l'activer, il faut te connecter avec Google : le chiffrement protège le dressing enregistré dans ton Google Drive.",
+  pdOn:"🔒 Chiffrement avancé activé", pdOff:"Chiffrement avancé désactivé", pdEnable:"Activer le chiffrement avancé",
+  pdChange:"Changer le code", pdDisable:"Désactiver le chiffrement", pdSetTitle:"Choisis ton code",
+  pdWarn:"<b>⚠️ Important : si tu oublies le code, il n'y a aucun moyen de le récupérer.</b>Même OutfitDay ne peut pas le récupérer ni le réinitialiser, car le code n'est enregistré nulle part. Sans le code, le dressing enregistré dans ton Google Drive restera illisible pour toujours. Note-le dans un endroit sûr.", pdCode:"Code (chiffres uniquement, au moins 6)", pdCode2:"Répète le code",
+  pdOld:"Code actuel", pdNew:"Nouveau code (au moins 6 chiffres)", pdTip:"Plus tu utilises de chiffres, plus il est difficile à deviner : nous te conseillons au moins 8 chiffres, sans date de naissance ni suite comme 123456.",
+  pdAgree:"J'ai compris : si j'oublie le code, personne ne pourra le récupérer.", pdActivate:"Activer", pdErrShort:"Le code doit comporter au moins 6 chiffres, uniquement des chiffres.",
+  pdErrSame:"Les deux codes ne sont pas identiques.", pdErrEasy:"Ce code est trop facile à deviner : choisis-en un autre.", pdErrAgree:"Confirme que tu as compris que le code ne peut pas être récupéré.",
+  pdWorking:"Je protège tes données…", pdDone:"C'est fait ! Tes données sont protégées 🔒", pdChanged:"Code changé !",
+  pdOffTitle:"Désactiver le chiffrement ?", pdOffText:"Saisis ton code pour confirmer. Le dressing de ton Google Drive sera de nouveau enregistré sans code.", pdOffDone:"Chiffrement désactivé.",
+  pdWrong:"Code incorrect.", pdWait:"Trop de tentatives. Réessaie dans {n} secondes.", pdChecking:"Vérification…",
+  pdUnlockTitle:"Saisis ton code", pdUnlockText:"Ton dressing est protégé par le chiffrement avancé. Saisis le code que tu as choisi pour l'ouvrir sur cet appareil.", pdUnlock:"Déverrouiller",
+  pdForgot:"Je ne me souviens plus du code", pdForgotTitle:"Tu as oublié ton code ?", pdForgotText:"Le code ne peut pas être récupéré, même pas par OutfitDay. Tu peux seulement recommencer : le dressing protégé de ton Google Drive sera supprimé et remplacé par celui de cet appareil. Les pièces enregistrées seulement dans Drive seront perdues.",
+  pdForgotOk:"Supprimer et recommencer", pdLocked:"Ton dressing dans Drive est protégé : pour le synchroniser, touche Synchroniser et saisis ton code.", w_f18:"<b>Protection des données</b><span>Si tu veux, protège le dressing enregistré dans ton Google Drive avec le chiffrement avancé et un code que toi seul connais.</span>",
+  rqBtn:"📥 Demande tes données", rqTitle:"Demande tes données", rqIntro:"OutfitDay n'a pas de serveur : son créateur ne conserve ni tes vêtements, ni tes photos, ni tes réglages. C'est pourquoi la demande est immédiate : ci-dessous tu trouves exactement où se trouvent toutes tes données et comment en obtenir une copie.",
+  rqDev:"📱 Sur cet appareil", rqDevT:"Tes pièces avec leurs photos, tes réglages, ton style, les tenues des jours passés et ta progression Outfit Pro sont enregistrés dans la mémoire du navigateur de cet appareil. Tu peux tout télécharger dans un seul fichier.", rqDevB:"Télécharger toutes mes données",
+  rqDevDone:"Fichier téléchargé : tu le trouveras dans le dossier Téléchargements.", rqDrive:"☁️ Dans ton Google Drive", rqDriveT:"Si tu te connectes avec Google, OutfitDay enregistre deux fichiers dans un dossier caché de ton Drive réservé au site : <b>outfitday.json</b> (tout ton dressing, chiffré si tu as activé la protection) et <b>outfitday-alexa.json</b> (le fichier léger sans photos pour la skill Alexa). Les fichiers cachés ne s'ouvrent pas depuis Drive, mais tu peux les télécharger ici. Pour les supprimer : Google Drive → Paramètres → Gérer les applications → OutfitDay → Options → Supprimer les données d'application cachées.",
+  rqDriveB:"Télécharger les fichiers du Drive", rqDriveNo:"Tu ne t'es pas connecté avec Google, donc il n'y a rien d'OutfitDay dans ton Drive.", rqDriveNone:"Il n'y a pas encore de fichiers OutfitDay dans ton Drive.",
+  rqDriveErr:"Échec du téléchargement depuis Drive. Réessaie dans un instant.", rqAlexa:"🗣️ Alexa", rqAlexaT:"La skill OutfitDay lit seulement le fichier léger de ton Drive. Les enregistrements de ta voix sont conservés par Amazon : tu peux les voir et les supprimer dans l'app Alexa, dans les paramètres Confidentialité d'Alexa.",
+  rqServ:"🌍 Services utilisés par le site", rqServT:"Pour la météo, le site envoie ta position ou ta ville à Open-Meteo. Pour trouver le nom de ta ville et les boutiques proches, il utilise OpenStreetMap. Si le GPS ne marche pas, il estime ta ville à partir de ta connexion internet (ipapi, ipwho.is, GeoJS). Ils reçoivent seulement ce qui est nécessaire sur le moment et OutfitDay ne conserve rien : pour les données gardées par ces services, il faut s'adresser à eux.", rqMe:"👤 Le créateur d'OutfitDay",
+  rqMeT:"Il reçoit seulement les réponses au questionnaire facultatif, qui sont anonymes : ni nom, ni email. C'est pourquoi il est impossible de retrouver tes réponses ou de te les rendre. Il ne reçoit aucune autre donnée.", rqPriv:"Lire la politique de confidentialité",
+  setA11y:"♿ Accessibilité", a11Title:"Accessibilité", a11Explain:"Rends OutfitDay plus confortable à voir, toucher et écouter. Ces choix valent seulement sur cet appareil. Si tu as déjà activé « Réduire les animations » ou « Augmenter le contraste » sur ton téléphone, OutfitDay les suit tout seul. OutfitDay fonctionne aussi avec VoiceOver et TalkBack.",
+  vfName:"Voice Fashion", vfSub:"Le site te lit tout à voix haute", vfDesc:"Touche une fois n'importe quel élément pour entendre ce que c'est, touche-le encore pour l'utiliser. Quand tu ouvres une section ou une fenêtre, il te la lit. Si tu utilises déjà VoiceOver ou TalkBack, ne l'active pas, sinon tu entendrais deux voix en même temps.",
+  vfRate:"Vitesse de la voix", rateSlow:"Lente", rateNorm:"Normale",
+  rateFast:"Rapide", vfVoice:"Voix", vfVoiceSys:"Voix du téléphone",
+  vfTry:"▶ Essayer la voix", vfSample:"Salut ! Je suis la voix d'OutfitDay.", a11Size:"🔠 Taille du texte",
+  a11SizeD:"Agrandit les textes et les boutons de tout le site.", sizeN:"Normale", sizeL:"Grande",
+  sizeXL:"Très grande", a11Bold:"✍️ Texte en gras", a11BoldD:"Tous les textes plus épais et plus faciles à lire.",
+  a11Contrast:"🌓 Contraste élevé", a11ContrastD:"Textes et bordures plus marqués, pas de texte gris clair.", a11Invert:"🔄 Inverser les couleurs",
+  a11InvertD:"Classique inverse tout le site. Intelligente inverse le site mais garde les photos de tes vêtements dans leurs vraies couleurs.", invNone:"Non", invClassic:"Classique",
+  invSmart:"Intelligente", a11Motion:"🎞️ Réduire les animations", a11MotionD:"Supprime les animations et les effets de mouvement.",
+  a11Read:"🔊 Lis ma tenue", a11ReadD:"Ajoute dans la Tenue du jour un bouton qui te dit à voix haute quoi porter et quel temps il fait.", a11Color:"🎨 Couleur dite à voix haute",
+  a11ColorD:"Quand tu ajoutes une pièce, le site te dit à voix haute la couleur reconnue, pour que tu puisses la confirmer ou la corriger.", a11Big:"👆 Boutons plus grands", a11BigD:"Des boutons plus hauts et plus faciles à toucher.",
+  a11On:"Activé", a11Off:"Désactivé", a11Reset:"Réinitialiser",
+  a11ResetDone:"Accessibilité réinitialisée.", a11Home:"Appliquer", readBtn:"🔊 Lis ma tenue",
+  readIntro:"Voici ta tenue du jour : {list}.", readColor:"Couleur reconnue : {c}.", vfBtn:"bouton",
+  vfLink:"lien", vfField:"champ de texte", vfCheck:"case",
+  vfChecked:"cochée", vfUnchecked:"non cochée", vfImg:"photo",
+  vfClose:"Fermer la fenêtre. Touche encore pour la fermer.", vfOnMsg:"Voice Fashion activée. Touche une fois pour écouter, touche encore pour utiliser.", vfOffMsg:"Voice Fashion désactivée.",
+  vfNoVoice:"Ce navigateur ne sait pas lire à voix haute.",
   pa14:"🎨 <b>Couleur et fond</b> · personnalise le site avec des dégradés doux ou la couleur unie que tu préfères",
   langSearch:"Cherche une langue…",
   langNone:"Aucune langue trouvée.",
@@ -2820,8 +3025,8 @@ function renderOutfit(force){
   const hasF=pieces.some(p=>roleOf(p.cat)==='mid'),hasT=pieces.some(p=>roleOf(p.cat)==='top');
   const pro=isPro();
   box.innerHTML=`${pro?`<div class="greet">${greeting()}</div>${reviewDue()?`<div class="revbanner"><b>${t('rvBanner')}</b><span>${t('rvBannerTx')}</span>
-    <button class="btn" id="rvGo">${t('rvBtn')}</button></div>`:''}`:''}<div class="outfit">${pieces.map((p,idx)=>`
-      <div class="piece"><img src="${p.img}" alt="">
+    <button class="btn" id="rvGo">${t('rvBtn')}</button></div>`:''}`:''}${A11().read||A11().vf?`<button class="btn blue readbtn" id="readOut">${t('readBtn')}</button>`:''}<div class="outfit">${pieces.map((p,idx)=>`
+      <div class="piece"><img src="${p.img}" alt="${esc(a11Name(p))}">
         <div><div class="lab">${catIcon(p.cat)} ${esc(pieceLabel(p))}</div>
         <div class="nm">${dotHTML(p)}${colText(p)}</div>
         ${p.brand?`<div class="brandtag">${esc(p.brand)}</div>`:''}
@@ -2834,8 +3039,12 @@ function renderOutfit(force){
     ${pro&&ADV().dayColor&&!pieces.some(p=>p.color===ADV().dayColor)?`<p class="tip" style="color:#ffb86b">🎨 ${t('dcNone',{c:colName(ADV().dayColor).toLowerCase()})}</p>`:''}
     <div class="row2"><button class="btn ghost" id="again">${t('another')}</button>
       <button class="btn blue" id="styleBtn">${t('styleBtn')}</button></div>
-    <p class="tip">${t('outfitTip')}</p>`;
+    <p class="tip">${t('outfitTip')}</p>
+    ${ALEXA_LIVE?`<a class="btn blue" id="alexaBtn" href="${t('axStoreUrl')}" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;margin-top:14px">${t('axBtn')}</a><p class="axdesc">${t('axDesc')}</p>
+    <button class="btn ghost" id="alexaHow" style="margin-top:10px">${t('axHow')}</button>`:''}`;
+  const ab=box.querySelector('#alexaHow');if(ab)ab.onclick=openAlexa;
   document.getElementById('again').onclick=()=>renderOutfit(true);
+  const ro=box.querySelector('#readOut');if(ro)ro.onclick=readOutfit;
   document.getElementById('styleBtn').onclick=()=>openStyle(false);
   box.querySelectorAll('[data-change]').forEach(b=>b.onclick=()=>changePiece(+b.dataset.change));
   const rv=box.querySelector('#rvGo');if(rv)rv.onclick=openReview;
@@ -2882,7 +3091,7 @@ function renderWardrobe(){
     const list=ITEMS.filter(i=>i.cat===c&&matchQ(i,q)).sort((a,b)=>b.added-a.added);
     return `<div class="cat"><h3>${catIcon(c)} ${esc(catName(c))} <span>${list.length}</span></h3>
       ${list.length?`<div class="grid">${list.map(i=>`
-        <div class="item"><img src="${i.img}" alt="">
+        <div class="item"><img src="${i.img}" alt="${esc(a11Name(i))}">
           <div class="bar">
             <div class="meta">${dotHTML(i)}${colText(i)}</div>
             ${hasVar(i.cat)?`<div class="meta2">${pieceLabel(i)}</div>`:''}
@@ -2988,7 +3197,7 @@ function openAdd(){
   const fi=document.getElementById('fileInput');const choose=()=>{fi.value='';fi.click()};
   s.querySelector('#pick').onclick=choose;s.querySelector('#prev').onclick=choose;
   fi.onchange=async()=>{const f=fi.files[0];if(!f)return;
-    try{const im=await loadImage(f);img=compress(im);st.color=detectColor(im);
+    try{const im=await loadImage(f);img=compress(im);st.color=detectColor(im);sayColor(st.color);
       const p=s.querySelector('#prev');p.src=img;p.classList.remove('hidden');s.querySelector('#pick').classList.add('hidden');redraw();
     }catch(e){toast(t('badPhoto'))}};
   s.querySelector('#cancel').onclick=()=>s.remove();
@@ -3036,7 +3245,7 @@ function bulkWizard(files){
   async function load(){
     if(i>=files.length)return finish();
     wz.innerHTML=`<h2>${t('itemOf',{i:i+1,n:files.length})}</h2><p class="step">${t('reading')}</p>`;
-    try{const im=await loadImage(files[i]);img=compress(im);st={cat:null,len:null,color:detectColor(im),brand:''};draw()}
+    try{const im=await loadImage(files[i]);img=compress(im);st={cat:null,len:null,color:detectColor(im),brand:''};draw();sayColor(st.color)}
     catch(e){toast(t('unreadable'));i++;load()}
   }
   function draw(){
@@ -3200,17 +3409,19 @@ function openBags(){
 /* ================= IMPOSTAZIONI ================= */
 function openSettings(){
   const s=sheet(`<h2>⚙︎ ${t('settings')}</h2><div class="langs">
-    <button id="sLang">${t('setLang')}</button><button id="sGender">${t('setGender')}</button><button id="sTemp">${t('setTemp')}</button><button id="sVar">${t('setVar')}</button>
-    <button id="sCats">${t('setCats')}</button><button id="sBags">${t('setBags')}</button>
+    <button id="sLang">${t('setLang')}</button><button id="sA11y">${t('setA11y')}</button><button id="sGender">${t('setGender')}</button><button id="sTemp">${t('setTemp')}</button><button id="sVar">${t('setVar')}</button>
+    <button id="sCats">${t('setCats')}</button><button id="sBags">${t('setBags')}</button><button id="sData">${t('setData')}</button>
     ${isPro()?`<button id="sAdv">${t('setAdv')}</button><button id="sTheme">${t('setTheme')}</button>`:''}</div>`);
   const ad=s.querySelector('#sAdv');if(ad)ad.onclick=()=>{s.remove();openAdvanced()};
   const th=s.querySelector('#sTheme');if(th)th.onclick=()=>{s.remove();openTheme()};
   s.querySelector('#sLang').onclick=()=>{s.remove();openLang()};
+  s.querySelector('#sA11y').onclick=()=>{s.remove();openA11y()};
   s.querySelector('#sTemp').onclick=()=>{s.remove();openTemp()};
   s.querySelector('#sVar').onclick=()=>{s.remove();openVariety()};
   s.querySelector('#sGender').onclick=()=>{s.remove();openGender(false)};
   s.querySelector('#sCats').onclick=()=>{s.remove();openMyCats()};
   s.querySelector('#sBags').onclick=()=>{s.remove();openBags()};
+  s.querySelector('#sData').onclick=()=>{s.remove();openData()};
 }
 function openLang(){
   const all=Object.entries(allLangs());
@@ -3393,18 +3604,19 @@ async function syncNow(){
     let id=LS.get('driveFile',null),cloud=null;
     if(id){try{cloud=await driveRead(id)}catch(e){id=null}}
     if(!id){id=await driveFind();if(id)cloud=await driveRead(id)}
+    cloud=await pdOpen(cloud); // armadio protetto: si apre con la chiave o con il codice
     if(cloud)await mergeCloud(cloud);
-    id=await driveWrite(id,localSnapshot());
+    id=await driveWrite(id,await pdSeal(localSnapshot()));
     LS.set('driveFile',id);LS.set('dirty',false);LS.set('lastSync',Date.now());
     try{await syncAlexa()}catch(e){console.warn('alexa',e)}
     refresh();if(WSTATE==='ok')renderWeather();
-  }catch(e){console.warn(e);LS.set('syncErr',true)}
-  finally{SYNCING=false;updateAccBtn()}
+  }catch(e){console.warn(e);LS.set('syncErr',true);if(e&&e.message==='pin')setTimeout(()=>toast(t('pdLocked')),3000)}
+  finally{SYNCING=false;updateAccBtn();if(LS.get('resync',false)){LS.del('resync');setTimeout(syncNow,300)}}
 }
 /* File leggero per la skill Alexa: capi senza foto, stile, posizione e outfit di oggi.
    Se Alexa ha scelto un outfit più recente, il sito lo mostra come outfit del giorno. */
 const ALEXA_NAME='outfitday-alexa.json';
-const ALEXA_LIVE=false; // diventa true quando Amazon approva la skill
+const ALEXA_LIVE=true; // skill approvata da Amazon e pubblica dal 3/12/2026
 async function syncAlexa(){
   let id=LS.get('alexaFile',null),cur=null;
   if(id){try{cur=await driveRead(id)}catch(e){id=null}}
@@ -3490,6 +3702,186 @@ function showSyncInfo(after){
 }
 
 
+/* ================= PROTEZIONE DEI DATI =================
+   Crittografia avanzata facoltativa (base e Pro): l'armadio salvato nel Google Drive viene cifrato
+   con AES-GCM a 256 bit. La chiave nasce dal codice dell'utente (PBKDF2-SHA256, 600.000 passaggi).
+   Il codice non viene mai salvato: su questo dispositivo resta solo la chiave, non esportabile.
+   Il file leggero per Alexa (senza foto) resta in chiaro, altrimenti la skill non potrebbe leggerlo. */
+const PD_ITER=600000;
+const CRIPTO=()=>LS.get('cripto',null);
+let PDKEY=null;
+const b64e=buf=>{const u=new Uint8Array(buf);let s='';for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+const b64d=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u};
+async function pdDerive(code,salt,iter){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
+  return crypto.subtle.deriveKey({name:'PBKDF2',salt:b64d(salt),iterations:iter||PD_ITER,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+}
+async function pdEnc(key,text){const iv=crypto.getRandomValues(new Uint8Array(12));
+  const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(text));return {iv:b64e(iv),ct:b64e(ct)}}
+async function pdDec(key,iv,ct){return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(iv)},key,b64d(ct)))}
+// la chiave resta solo su questo dispositivo, in un archivio separato
+const KEYDB={
+  open(){return new Promise((res,rej)=>{const r=indexedDB.open('outfitday-chiave',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})},
+  async get(){try{const db=await KEYDB.open();return await new Promise(res=>{const q=db.transaction('k').objectStore('k').get('key');q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)})}catch(e){return null}},
+  async set(v){try{const db=await KEYDB.open();await new Promise(res=>{const tx=db.transaction('k','readwrite');if(v)tx.objectStore('k').put(v,'key');else tx.objectStore('k').delete('key');tx.oncomplete=res;tx.onerror=res;tx.onabort=res})}catch(e){}}
+};
+async function pdKey(){if(PDKEY)return PDKEY;const c=CRIPTO();if(!c)return null;const k=await KEYDB.get();if(k&&k.salt===c.salt){PDKEY=k.key;return PDKEY}return null}
+async function pdSave(key,salt,iter){PDKEY=key;const check=await pdEnc(key,'OutfitDay-ok');
+  LS.set('cripto',{salt,iter,check,t:Date.now()});await KEYDB.set({key,salt})}
+async function pdForget(){PDKEY=null;LS.del('cripto');await KEYDB.set(null)}
+async function pdCheck(code){const c=CRIPTO();if(!c)return null;
+  try{const k=await pdDerive(code,c.salt,c.iter);if(await pdDec(k,c.check.iv,c.check.ct)==='OutfitDay-ok')return k}catch(e){}return null}
+const pdEasy=c=>/^(\d)\1+$/.test(c)||[1,9].some(d=>[...c].every((x,i)=>!i||(+c[i-1]+d)%10===+x));
+function pdWaitMsg(){const w=LS.get('pinWait',0)-Date.now();return w>0?t('pdWait',{n:Math.ceil(w/1000)}):''}
+function pdFail(){const n=LS.get('pinFails',0)+1;if(n>=5){LS.set('pinWait',Date.now()+30000);LS.set('pinFails',0)}else LS.set('pinFails',n)}
+const pdInput=(id,nw)=>`<input class="pdin" id="${id}" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="32" autocomplete="${nw?'new-password':'off'}">`;
+// cosa va nel Drive: il pacchetto cifrato se la protezione è attiva, altrimenti i dati come sempre
+async function pdSeal(snap){
+  const c=CRIPTO();
+  if(!c)return Object.assign(snap,{encOff:LS.get('criptoOff',0)});
+  const k=await pdKey();if(!k)throw new Error('pin'); // mai scrivere in chiaro se la protezione è attiva
+  const e=await pdEnc(k,JSON.stringify(snap));
+  return {app:'OutfitDay',v:2,saved:snap.saved,enc:{alg:'AES-GCM-256',kdf:'PBKDF2-SHA256',iter:c.iter,salt:c.salt,iv:e.iv},data:e.ct};
+}
+// file letto dal Drive: se è cifrato lo apre con la chiave di questo dispositivo, altrimenti chiede il codice
+async function pdOpen(raw){
+  if(!raw||!raw.enc){
+    const c=CRIPTO();if(c&&raw&&(raw.encOff||0)>(c.t||0))await pdForget(); // disattivata da un altro dispositivo
+    return raw;
+  }
+  const e=raw.enc,c=CRIPTO();
+  const tryKey=async k=>{try{return JSON.parse(await pdDec(k,e.iv,raw.data))}catch(x){return null}};
+  const k=c&&c.salt===e.salt?await pdKey():null;
+  if(k){const o=await tryKey(k);if(o)return o}
+  const r=await askPin(async code=>{const kk=await pdDerive(code,e.salt,e.iter);const o=await tryKey(kk);if(o)await pdSave(kk,e.salt,e.iter);return o});
+  if(r==='reset'){await pdForget();LS.set('criptoOff',Date.now());return null} // ricomincia: il Drive viene sovrascritto
+  if(!r)throw new Error('pin');
+  return r;
+}
+function askPin(tryFn){return new Promise(res=>{
+  let done=false;const end=v=>{if(!done){done=true;res(v)}};
+  const s=sheet(`<h2>🔐 ${t('pdUnlockTitle')}</h2><p class="sub">${t('pdUnlockText')}</p>
+    ${pdInput('pdC')}<p class="pderr" id="pdE"></p>
+    <button class="btn blue" id="pdGo">${t('pdUnlock')}</button>
+    <button class="btn ghost" id="pdF" style="margin-top:10px">${t('pdForgot')}</button>`,()=>end(null));
+  const inp=s.querySelector('#pdC'),err=s.querySelector('#pdE'),go=s.querySelector('#pdGo');
+  const tryIt=async()=>{
+    const w=pdWaitMsg();if(w){err.textContent=w;return}
+    const code=inp.value.trim();if(!/^\d{6,32}$/.test(code)){err.textContent=t('pdWrong');return}
+    go.disabled=true;go.textContent=t('pdChecking');err.textContent='';
+    const o=await tryFn(code);
+    go.disabled=false;go.textContent=t('pdUnlock');
+    if(o){LS.del('pinFails');s.remove();end(o)}else{pdFail();inp.value='';err.textContent=pdWaitMsg()||t('pdWrong')}
+  };
+  go.onclick=tryIt;inp.onkeydown=ev=>{if(ev.key==='Enter')tryIt()};
+  s.querySelector('#pdF').onclick=async()=>{if(await ask(t('pdForgotTitle'),t('pdForgotText'),t('pdForgotOk'))){s.remove();end('reset')}};
+  setTimeout(()=>inp.focus(),200);
+})}
+// salvataggio subito dopo aver cambiato la protezione
+function syncSoon(){if(!ACC())return;LS.set('dirty',true);updateAccBtn();
+  if(SYNCING){LS.set('resync',true);return}if(hasToken())syncNow();else kickSync()}
+function openData(){
+  const s=sheet('<div id="pdx"></div>'),box=s.querySelector('#pdx');
+  const on=!!CRIPTO(),acc=!!ACC();
+  box.innerHTML=`<h2>🔐 ${t('pdTitle')}</h2><div class="explain">${t('pdExplain')}</div>
+    <p class="pdstate${on?' on':''}">${on?t('pdOn'):t('pdOff')}</p>
+    ${!acc?`<p class="sub">${t('pdNeedAcc')}</p><button class="btn blue" id="pdAcc">${t('acc_login')}</button>`
+      :on?`<button class="btn blue" id="pdCh">${t('pdChange')}</button><button class="btn danger" id="pdOffB" style="margin-top:10px">${t('pdDisable')}</button>`
+      :`<button class="btn blue" id="pdOnB">${t('pdEnable')}</button>`}
+    <p class="pdnote">${t('pdAlexa')}</p>
+    <div class="pdsep"></div><button class="btn ghost" id="pdReq">${t('rqBtn')}</button>`;
+  const b=id=>box.querySelector(id);
+  b('#pdReq').onclick=()=>{s.remove();openRequest()};
+  if(b('#pdAcc'))b('#pdAcc').onclick=()=>{s.remove();openAuthChoice()};
+  if(b('#pdOnB'))b('#pdOnB').onclick=()=>{s.remove();openPdSetup(false)};
+  if(b('#pdCh'))b('#pdCh').onclick=()=>{s.remove();openPdSetup(true)};
+  if(b('#pdOffB'))b('#pdOffB').onclick=()=>{s.remove();openPdOff()};
+}
+/* ---- Richiedi i tuoi dati: dove si trovano e copia scaricabile ---- */
+function pdDownload(name,text){
+  const url=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+  const a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+function pdAllLocal(){
+  const store={},skip=new Set(['cripto','pinFails','pinWait','resync']);
+  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(skip.has(k))continue;
+    const v=localStorage.getItem(k);try{store[k]=JSON.parse(v)}catch(e){store[k]=v}}}catch(e){}
+  return {app:'OutfitDay',tipo:'copia completa dei dati',creata:new Date().toISOString(),sito:location.origin+location.pathname,
+    capi:ITEMS,impostazioniEDati:store};
+}
+function openRequest(){
+  const acc=!!ACC();
+  const s=sheet(`<h2>📥 ${t('rqTitle')}</h2><div class="explain">${t('rqIntro')}</div>
+    <div class="rqbox"><b>${t('rqDev')}</b><p>${t('rqDevT')}</p><button class="btn blue" id="rqDev">${t('rqDevB')}</button></div>
+    <div class="rqbox"><b>${t('rqDrive')}</b><p>${t('rqDriveT')}</p>
+      ${acc?`<button class="btn ghost" id="rqDrv">${t('rqDriveB')}</button>`:`<p class="pdnote">${t('rqDriveNo')}</p>`}</div>
+    <div class="rqbox"><b>${t('rqAlexa')}</b><p>${t('rqAlexaT')}</p></div>
+    <div class="rqbox"><b>${t('rqServ')}</b><p>${t('rqServT')}</p></div>
+    <div class="rqbox"><b>${t('rqMe')}</b><p>${t('rqMeT')}</p></div>
+    <a class="btn ghost" href="privacy.html" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">${t('rqPriv')}</a>`);
+  s.querySelector('#rqDev').onclick=()=>{pdDownload('outfitday-dati-'+isoDay()+'.json',JSON.stringify(pdAllLocal(),null,1));toast(t('rqDevDone'))};
+  const dv=s.querySelector('#rqDrv');
+  if(dv)dv.onclick=()=>{
+    if(!initGis())return toast(t('accNoGoogle'));
+    getToken('').then(async()=>{
+      dv.disabled=true;let n=0;
+      try{for(const name of [DRIVE_NAME,ALEXA_NAME]){const id=await driveFind(name);if(!id)continue;
+          pdDownload(name.replace('.json','-'+isoDay()+'.json'),await (await gfetch(`https://www.googleapis.com/drive/v3/files/${id}?alt=media`)).text());n++;
+          await new Promise(r=>setTimeout(r,600))}
+        toast(n?t('rqDevDone'):t('rqDriveNone'))}
+      catch(e){toast(t('rqDriveErr'))}
+      dv.disabled=false;
+    }).catch(()=>toast(t('accFail')));
+  };
+}
+function openPdSetup(change){
+  const s=sheet(`<h2>🔐 ${t('pdSetTitle')}</h2><div class="pdwarn">${t('pdWarn')}</div>
+    ${change?`<label class="pdl">${t('pdOld')}${pdInput('pO')}</label>`:''}
+    <label class="pdl">${change?t('pdNew'):t('pdCode')}${pdInput('p1',true)}</label>
+    <label class="pdl">${t('pdCode2')}${pdInput('p2',true)}</label>
+    <p class="pdnote">${t('pdTip')}</p>
+    <label class="pdagree"><input type="checkbox" id="pA"><span>${t('pdAgree')}</span></label>
+    <p class="pderr" id="pE"></p>
+    <button class="btn blue" id="pGo">${change?t('pdChange'):t('pdActivate')}</button>
+    <button class="btn ghost" id="pNo" style="margin-top:10px">${t('cancel')}</button>`);
+  const q=id=>s.querySelector(id),err=q('#pE'),go=q('#pGo');
+  q('#pNo').onclick=()=>s.remove();
+  go.onclick=async()=>{
+    kickSync(); // rinnova il collegamento con Google finché il tocco è valido
+    const c1=q('#p1').value.trim(),c2=q('#p2').value.trim();
+    if(!/^\d{6,32}$/.test(c1))return err.textContent=t('pdErrShort');
+    if(c1!==c2)return err.textContent=t('pdErrSame');
+    if(pdEasy(c1))return err.textContent=t('pdErrEasy');
+    if(!q('#pA').checked)return err.textContent=t('pdErrAgree');
+    if(change){const w=pdWaitMsg();if(w)return err.textContent=w;
+      go.disabled=true;go.textContent=t('pdChecking');
+      const ok=await pdCheck(q('#pO').value.trim());
+      go.disabled=false;go.textContent=t('pdChange');
+      if(!ok){pdFail();q('#pO').value='';return err.textContent=pdWaitMsg()||t('pdWrong')}
+      LS.del('pinFails');}
+    go.disabled=true;go.textContent=t('pdWorking');err.textContent='';
+    const salt=b64e(crypto.getRandomValues(new Uint8Array(16)));
+    await pdSave(await pdDerive(c1,salt,PD_ITER),salt,PD_ITER);
+    s.remove();toast(change?t('pdChanged'):t('pdDone'));syncSoon();
+  };
+}
+function openPdOff(){
+  const s=sheet(`<h2>🔓 ${t('pdOffTitle')}</h2><p class="sub">${t('pdOffText')}</p>${pdInput('pO')}<p class="pderr" id="pE"></p>
+    <div class="row"><button class="btn ghost" id="pNo">${t('cancel')}</button>
+    <button class="btn" id="pGo" style="background:var(--danger);box-shadow:none">${t('pdDisable')}</button></div>`);
+  const q=id=>s.querySelector(id),err=q('#pE'),go=q('#pGo');
+  q('#pNo').onclick=()=>s.remove();
+  go.onclick=async()=>{
+    kickSync();
+    const w=pdWaitMsg();if(w)return err.textContent=w;
+    go.disabled=true;const k=await pdCheck(q('#pO').value.trim());go.disabled=false;
+    if(!k){pdFail();q('#pO').value='';return err.textContent=pdWaitMsg()||t('pdWrong')}
+    LS.del('pinFails');await pdForget();LS.set('criptoOff',Date.now());
+    s.remove();toast(t('pdOffDone'));syncSoon();
+  };
+}
+
 /* ---- pulsante in alto a sinistra ---- */
 function updateAccBtn(){if(typeof renderPro==='function'&&document.getElementById('proBox'))try{renderPro()}catch(e){}
 
@@ -3556,7 +3948,7 @@ function openAccount(){
     s.remove();
     if(!await ask(t('logoutTitle'),t('logoutText'),t('logout')))return;
     try{if(TOKEN&&window.google)google.accounts.oauth2.revoke(TOKEN,()=>{})}catch(e){}
-    TOKEN=null;TOKEN_EXP=0;['account','dirty','driveFile','lastSync','syncErr'].forEach(k=>LS.del(k));
+    TOKEN=null;TOKEN_EXP=0;['account','dirty','driveFile','lastSync','syncErr'].forEach(k=>LS.del(k));await pdForget();
     updateAccBtn();toast(t('loggedOut'));
   };
 }
@@ -3649,7 +4041,7 @@ function openTheme(){
   if(!isPro())return;
   const s=sheet('<div id="thm"></div>');const box=s.querySelector('#thm');
   const same=(a,b)=>a&&b&&a.type===b.type&&JSON.stringify(a.c)===JSON.stringify(b.c);
-  function pick(th){if(th)LS.set('tema',th);else LS.del('tema');applyTheme();draw();toast(t('themeSaved'))}
+  function pick(th){if(th)LS.set('tema',th);else LS.del('tema');applyTheme();draw()}
   function draw(){const cur=LS.get('tema',null);
     const custom=cur&&cur.type==='solid'&&!THEME_SOLIDS.includes(cur.c)?cur.c:'#7c6cff';
     box.innerHTML=`<h2>🎨 ${t('themeTitle')}</h2><div class="explain">${t('themeExplain')}</div>
@@ -3660,11 +4052,13 @@ function openTheme(){
       <div class="thgrid solid">${THEME_SOLIDS.map(c=>{const th={type:'solid',c};
         return `<button class="thsw${same(cur,th)?' on':''}" data-c="${c}" style="background:${c};--ck:${themeVars(th).light?'#15161a':'#fff'}" aria-label="${c}"></button>`}).join('')}</div>
       <label class="thcustom"><input type="color" id="thPick" value="${custom}"><span>${t('themeCustom')}</span></label>
-      <button class="btn ghost" id="thReset" style="margin-top:8px">${t('themeDefault')}</button>`;
+      <button class="btn ghost" id="thReset" style="margin-top:8px">${t('themeDefault')}</button>
+      <button class="btn blue" id="thApply" style="margin-top:10px">${t('themeApply')}</button>`;
     box.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick({type:'grad',c:THEME_GRADS[+b.dataset.g]}));
     box.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>pick({type:'solid',c:b.dataset.c}));
     box.querySelector('#thPick').onchange=e=>pick({type:'solid',c:e.target.value});
     box.querySelector('#thReset').onclick=()=>pick(null);
+    box.querySelector('#thApply').onclick=()=>{s.remove();toast(t('themeSaved'));showTab('outfit')}; // salva e torna alla home
   }
   draw();
 }
@@ -4635,7 +5029,7 @@ function asDescr(cat,cols,brs){ // "felpa blu Puma" per i messaggi "non trovo"
 /* ---------- stato, voce e ascolto ---------- */
 const AST={pending:null,convo:false,rec:null,listening:false,speaking:false,log:[]};
 const SRClass=window.SpeechRecognition||window.webkitSpeechRecognition;
-function asVoices(){if(!('speechSynthesis' in window))return [];const pre=LOCALE[LANG].slice(0,2);
+function asVoices(){if(!('speechSynthesis' in window))return [];const pre=(LOCALE[LANG]||LANG).slice(0,2).toLowerCase();
   const v=speechSynthesis.getVoices().filter(x=>(x.lang||'').toLowerCase().startsWith(pre));
   const fem=/alice|elsa|federica|paola|alessandra|isabella|serena|samantha|karen|kate|serena|moira|tessa|monica|paulina|marisol|amelie|audrey|marie|aurelie|helena|lucia|laura|female|femm|google/i;
   return v.sort((a,b)=>(fem.test(b.name)-fem.test(a.name))||a.name.localeCompare(b.name))}
@@ -4975,13 +5369,160 @@ function asResolve(f,then){
   return asSay(asFmt(r.which,{n:f.items.length,list:c.map((x,i)=>(i+1)+') '+asItem(x)).join(', ')}),c);
 }
 
+/* ---- OutfitDay su Alexa: istruzioni per trovare e attivare la skill ---- */
+function openAlexa(){
+  const acc=!!ACC();
+  const s=sheet(`<h2>🔊 ${t('axTitle')}</h2><div class="explain">${t('axIntro')}</div>
+    ${acc?'':`<p class="pdnote">${t('axNeedAcc')}</p><button class="btn blue" id="axAcc">${t('acc_login')}</button>`}
+    <ol class="axsteps">${['ax1','ax2','ax3','ax4','ax5'].map(k=>`<li>${t(k)}</li>`).join('')}</ol>
+    <a class="btn blue" href="${t('axStoreUrl')}" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none">${t('axStore')}</a>
+    <p class="step" style="margin:16px 0 4px">${t('axMore')}</p><ul class="bens">${['axQ1','axQ2','axQ3'].map(k=>`<li>${t(k)}</li>`).join('')}</ul>
+    <button class="btn ghost" id="axClose" style="margin-top:14px">${t('close')}</button>`);
+  const a=s.querySelector('#axAcc');if(a)a.onclick=()=>{s.remove();openAuthChoice()};
+  s.querySelector('#axClose').onclick=()=>{s.remove();showTab('outfit')};
+}
+
+/* ================= ACCESSIBILITÀ (base e Pro) =================
+   Opzioni salvate solo su questo dispositivo. Voice Fashion: lettore vocale integrato nel sito
+   (un tocco legge, il secondo tocco sullo stesso elemento lo usa). Usa la voce già presente nel telefono. */
+const A11_DEF={vf:false,rate:'n',voice:null,size:'n',bold:false,contrast:false,invert:'no',motion:false,read:false,color:false,big:false};
+const A11=()=>Object.assign({},A11_DEF,LS.get('a11y',{}));
+const mq=q=>{try{return matchMedia(q).matches}catch(e){return false}};
+function applyA11y(){
+  const a=A11(),h=document.documentElement,b=document.body;if(!b)return;
+  b.classList.toggle('a11-l',a.size==='l');b.classList.toggle('a11-xl',a.size==='xl');
+  b.classList.toggle('a11-b',a.bold);b.classList.toggle('a11-bb',a.big);
+  b.classList.toggle('a11-c',a.contrast||mq('(prefers-contrast: more)'));        // segue anche "Aumenta contrasto" del telefono
+  b.classList.toggle('a11-m',a.motion||mq('(prefers-reduced-motion: reduce)')); // segue anche "Riduci movimento"
+  h.classList.toggle('a11-ic',a.invert==='classic');h.classList.toggle('a11-is',a.invert==='smart');
+  const g=document.getElementById('gear');if(g)g.setAttribute('aria-label',t('settings'));
+}
+const VF_RATE={s:.75,n:1,f:1.3};
+let VFU=null;
+function vfSay(text){
+  if(!('speechSynthesis' in window)||!text)return;
+  const clean=String(text).replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE0F}⚙︎]/gu,'').replace(/\s+/g,' ').trim().slice(0,700);
+  if(!clean)return;
+  try{speechSynthesis.cancel()}catch(e){}
+  const a=A11(),u=new SpeechSynthesisUtterance(clean);VFU=u; // tenuta in memoria: su Safari altrimenti si interrompe
+  u.lang=LOCALE[LANG]||LANG;u.rate=VF_RATE[a.rate]||1; // sempre nella lingua del sito
+  const v=a.voice&&asVoices().find(x=>x.voiceURI===a.voice);if(v)u.voice=v;
+  setTimeout(()=>{try{speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){}},AS_IOS?120:0);
+}
+// sblocca la voce al primo tocco (iPhone e alcuni browser non parlano prima di un tocco)
+document.addEventListener('pointerdown',()=>{const a=A11();if((a.vf||a.read||a.color)&&!AST.unlocked)asUnlock()},true);
+
+/* ---- Voice Fashion ---- */
+const VF_SEL='button,a[href],[role=button],input,select,textarea,label,summary';
+const VF_TXT='h1,h2,h3,p,li,img,.explain,.lab,.nm,.tip,.layer,.greet,.brandtag,.sub,.step,.pdwarn,.toast,.trow,.desc';
+function vfLabel(el){
+  if(el.classList.contains('sheet-bg'))return t('vfClose');
+  const tag=el.tagName,chk=i=>i.closest('label')?.innerText.trim()||'';
+  const box=tag==='LABEL'?el.querySelector('input[type=checkbox],input[type=radio]'):(tag==='INPUT'&&/checkbox|radio/.test(el.type)?el:null);
+  if(box)return (chk(box)||el.getAttribute('aria-label')||'')+', '+t('vfCheck')+', '+(box.checked?t('vfChecked'):t('vfUnchecked'));
+  if(/^(INPUT|TEXTAREA|SELECT)$/.test(tag)){
+    const lab=el.closest('label'),own=lab?lab.innerText.trim():'';
+    const val=tag==='SELECT'?(el.options[el.selectedIndex]||{}).text||'':'';
+    return [own||el.getAttribute('aria-label')||el.placeholder||'',val,t('vfField')].filter(Boolean).join(', ')}
+  let txt=(el.getAttribute('aria-label')||'').trim();
+  if(!txt){const im=el.querySelector('img[alt]');txt=(el.innerText||el.textContent||'').trim()||(im?im.alt:'')}
+  const role=tag==='A'?t('vfLink'):t('vfBtn');
+  const pr=el.getAttribute('aria-pressed');
+  return txt+', '+role+(pr==='true'?', '+t('a11On'):pr==='false'&&el.classList.contains('a11tog')?', '+t('a11Off'):'');
+}
+function vfText(el){if(!el)return '';if(el.tagName==='IMG')return el.alt||t('vfImg');return (el.innerText||'').trim().slice(0,500)}
+let VFLAST=null,VFT=0,VFPASS=0,VFPASSEL=null;
+function vfMark(el){document.querySelectorAll('.vf-focus').forEach(x=>x.classList.remove('vf-focus'));if(el&&el.classList)el.classList.add('vf-focus')}
+window.addEventListener('click',e=>{
+  if(!A11().vf||!e.isTrusted)return;
+  if(Date.now()-VFPASS<400&&VFPASSEL&&(VFPASSEL.contains(e.target)||e.target.closest('label')===VFPASSEL))return; // clic collegato al secondo tocco (es. etichetta → casella)
+  const tg=e.target;if(!(tg instanceof Element))return;
+  let el=tg.closest(VF_SEL);if(!el&&tg.classList.contains('sheet-bg'))el=tg;
+  if(!el){const r=tg.closest(VF_TXT);if(r){vfMark(r);vfSay(vfText(r))}return}
+  if((el.tagName==='INPUT'&&!/checkbox|radio|button|submit|color|file|range/.test(el.type))||el.tagName==='TEXTAREA'||el.tagName==='SELECT')return; // letti quando si aprono
+  if(el===VFLAST&&Date.now()-VFT<20000){VFLAST=null;VFPASS=Date.now();VFPASSEL=el;vfMark(null);return} // secondo tocco: si usa
+  e.preventDefault();e.stopImmediatePropagation();
+  VFLAST=el;VFT=Date.now();vfMark(el);vfSay(vfLabel(el));
+},true);
+document.addEventListener('focusin',e=>{const el=e.target;if(A11().vf&&el&&/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)&&!/checkbox|radio|button|submit/.test(el.type))vfSay(vfLabel(el))});
+// finestre, avvisi e sezioni nuove vengono lette da sole
+new MutationObserver(ms=>{
+  if(!A11().vf)return;
+  for(const m of ms)for(const n of m.addedNodes){if(!(n instanceof Element))continue;
+    if(n.classList.contains('toast')){vfSay(n.textContent);return}
+    if(n.classList.contains('sheet-bg'))setTimeout(()=>{if(!n.isConnected)return;
+      const sh=n.querySelector('.sheet');const h=sh&&sh.querySelector('h2'),p=sh&&sh.querySelector('.explain,.sub,p');
+      vfSay([h&&h.innerText,p&&p.innerText].filter(Boolean).join('. '))},350)}
+}).observe(document.body,{childList:true});
+const _showTab=showTab;
+showTab=function(tab){_showTab(tab);if(A11().vf)setTimeout(()=>{
+  const ti=document.getElementById('title').textContent;
+  if(curTab()==='outfit')vfSay(ti+'. '+outfitSpeech());else vfSay(ti+'. '+(document.getElementById('subtitle').textContent||''))},150)};
+
+/* ---- Leggi il mio outfit ---- */
+function outfitSpeech(){
+  let s='';
+  if(CURRENT&&CURRENT.length)try{s=t('readIntro',{list:asList(CURRENT)})}catch(e){s=t('readIntro',{list:CURRENT.map(p=>pieceLabel(p)+' '+colName(p.color)).join(', ')})}
+  const wd=WEATHER&&WEATHER.days&&WEATHER.days[0];
+  if(wd)try{const place=WEATHER.place?' '+({it:'a',en:'in',es:'en',fr:'à'}[LANG]||'')+' '+WEATHER.place:'';
+    s+=' '+asFmt(ASL().r.weather,{Day:asCap(ASL().r.today),place,w:asWc(wd.code),max:Math.round(wd.max),min:Math.round(wd.min),p:wd.prob||0})}catch(e){}
+  const rain=document.querySelector('#outfitBox .rain,#weatherBox .rain,.rainnote');if(rain)s+=' '+rain.innerText;
+  return s.trim();
+}
+function readOutfit(){if(!('speechSynthesis' in window))return toast(t('vfNoVoice'));asUnlock();vfSay(outfitSpeech())}
+// colore riconosciuto, detto a voce durante il caricamento
+function sayColor(c){if(c&&A11().color)vfSay(t('readColor',{c:colName(c)}))}
+
+/* ---- schermata Accessibilità ---- */
+function openA11y(){
+  const s=sheet('<div id="a11"></div>'),box=s.querySelector('#a11');
+  const set=(k,v)=>{const a=A11();a[k]=v;LS.set('a11y',a);applyA11y()};
+  const nm={vf:'vfName',bold:'a11Bold',contrast:'a11Contrast',motion:'a11Motion',read:'a11Read',color:'a11Color',big:'a11Big',size:'a11Size',invert:'a11Invert',rate:'vfRate'};
+  const tog=(k,on)=>`<button class="a11tog" data-t="${k}" aria-pressed="${on}" aria-label="${esc(t(nm[k]))}">${on?t('a11On'):t('a11Off')}</button>`;
+  const seg=(k,cur,opts)=>`<div class="seg">${opts.map(([v,l])=>`<button data-s="${k}" data-v="${v}" aria-pressed="${cur===v}" aria-label="${esc(t(nm[k])+': '+t(l))}">${t(l)}</button>`).join('')}</div>`;
+  const row=(k,title,desc,ctrl,inline)=>`<div class="a11row"><div class="a11h"><b>${t(title)}</b>${inline?ctrl:''}</div><p>${t(desc)}</p>${inline?'':ctrl}</div>`;
+  function draw(){
+    const a=A11(),top=s.querySelector('.sheet').scrollTop,vs=asVoices();
+    box.innerHTML=`<h2>♿ ${t('a11Title')}</h2><div class="explain">${t('a11Explain')}</div>
+      <div class="a11row vfcard"><div class="a11h"><b>🗣️ ${t('vfName')}<span class="vfsub">${t('vfSub')}</span></b>${tog('vf',a.vf)}</div><p>${t('vfDesc')}</p>
+        ${a.vf||a.read||a.color?`<div class="lbl" style="margin-top:12px">${t('vfRate')}</div>${seg('rate',a.rate,[['s','rateSlow'],['n','rateNorm'],['f','rateFast']])}
+          <label class="lbl" style="display:block;margin-top:12px">${t('vfVoice')}<select class="a11sel" id="a11v"><option value="">${t('vfVoiceSys')}</option>
+            ${vs.map(v=>`<option value="${esc(v.voiceURI)}"${a.voice===v.voiceURI?' selected':''}>${esc(v.name)}</option>`).join('')}</select></label>
+          <button class="btn ghost small" id="a11try">${t('vfTry')}</button>`:''}</div>
+      ${row('size','a11Size','a11SizeD',seg('size',a.size,[['n','sizeN'],['l','sizeL'],['xl','sizeXL']]))}
+      ${row('bold','a11Bold','a11BoldD',tog('bold',a.bold),1)}
+      ${row('contrast','a11Contrast','a11ContrastD',tog('contrast',a.contrast),1)}
+      ${row('invert','a11Invert','a11InvertD',seg('invert',a.invert,[['no','invNone'],['classic','invClassic'],['smart','invSmart']]))}
+      ${row('motion','a11Motion','a11MotionD',tog('motion',a.motion),1)}
+      ${row('read','a11Read','a11ReadD',tog('read',a.read),1)}
+      ${row('color','a11Color','a11ColorD',tog('color',a.color),1)}
+      ${row('big','a11Big','a11BigD',tog('big',a.big),1)}
+      <button class="btn ghost" id="a11Reset" style="margin-top:14px">${t('a11Reset')}</button>
+      <button class="btn blue" id="a11Apply" style="margin-top:10px">${t('a11Home')}</button>`;
+    s.querySelector('.sheet').scrollTop=top;
+    box.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const k=b.dataset.t,v=!A11()[k];
+      if(k==='vf'&&v&&!('speechSynthesis' in window))return toast(t('vfNoVoice'));
+      set(k,v);if(k==='vf'||k==='read'||k==='color')asUnlock();
+      if(k==='vf')vfSay(v?t('vfOnMsg'):t('vfOffMsg'));if(k==='read')renderOutfit(false);draw()});
+    box.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{set(b.dataset.s,b.dataset.v);draw()});
+    const sel=box.querySelector('#a11v');if(sel)sel.onchange=()=>set('voice',sel.value||null);
+    const tr=box.querySelector('#a11try');if(tr)tr.onclick=()=>{asUnlock();vfSay(t('vfSample'))};
+    box.querySelector('#a11Reset').onclick=()=>{LS.del('a11y');applyA11y();renderOutfit(false);draw();toast(t('a11ResetDone'))};
+    box.querySelector('#a11Apply').onclick=()=>{s.remove();renderOutfit(false);showTab('outfit')};
+  }
+  draw();
+  if('speechSynthesis' in window&&!speechSynthesis.getVoices().length)speechSynthesis.addEventListener('voiceschanged',()=>{if(s.isConnected)draw()},{once:true});
+}
+
+function a11Name(p){try{return asItem(p)}catch(e){return pieceLabel(p)+' '+colName(p.color)}}
+
 /* ================= AVVIO ================= */
 (async()=>{
   LANG=pickLang();
   if(!TXT[LANG]&&!(await loadLangFile(LANG)))LANG='en';
   if(new URLSearchParams(location.search).has('lang'))try{history.replaceState(null,'',location.pathname)}catch(e){}
   applyStatic();
-  applyTheme();
+  applyTheme();applyA11y();
   try{await DB.open();ITEMS=await DB.all()}catch(e){ITEMS=[]}
   if(!LS.get('visto',false)){
     document.getElementById('welcome').classList.remove('hidden'); // solo al primo accesso
